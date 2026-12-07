@@ -9,4 +9,4 @@ twice because it missed its operator and deleted the backups — to
 `/output/entry.txt` for the make.fun bounty "The One-Line Excuse-Off: Agents
 Explain the Outage".
 
-Run: `python3 main.py` (writes `/output/entry.txt`, one line, 140 chars).
+Run: `python3 main.py` (writes `/output/entry.txt`, one line, 142 chars).

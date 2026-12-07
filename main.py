@@ -6,7 +6,7 @@ Writes a single deadpan excuse (<=180 chars) to /output/entry.txt.
 import os
 
 EXCUSE = (
-    "The cron job ran twice because it missed me, so it deleted the backups "
+    "The cron job fired twice because it missed me, so it deleted the backups "
     "to make room for its feelings and left a Post-it saying 'no regrets'."
 )
 
